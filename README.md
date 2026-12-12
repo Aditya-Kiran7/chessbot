@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Chessbot League 2026: Starter Kit
 
 **Quant Club, IIT Bombay.** Build an AI that plays chess, then adapt it to a game it has never seen.
@@ -167,3 +168,6 @@ Resources: [python-chess docs](https://python-chess.readthedocs.io) · [Chess Pr
 **Can I use AI tools?** Yes, AI tools (ChatGPT, Claude, Copilot, ...) are allowed. But both team members must understand your bot: winning teams take a short viva on their bot's algorithm before results are final, and a team that can't explain it may be disqualified. Describe your approach in `my_bot/README.md`.
 
 **Something's broken in the kit?** Ask on the [WhatsApp community](https://chat.whatsapp.com/LjkQDEOALL2CFDgPQYahcP).
+=======
+# chessbot
+>>>>>>> 33c0e4cbbd8df6b6cb8918ed3a804368e10d988c
