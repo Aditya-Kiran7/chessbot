@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Chessbot League 2026: Starter Kit
 
 **Quant Club, IIT Bombay.** Build an AI that plays chess, then adapt it to a game it has never seen.
